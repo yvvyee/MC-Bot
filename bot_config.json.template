@@ -1,0 +1,9 @@
+{
+  "telegram_token": "YOUR_TELEGRAM_BOT_TOKEN",
+  "allowed_user_ids": [
+    123456789
+  ],
+  "screen_session_name": "mc_server",
+  "start_command": "./start.command",
+  "working_directory": "/home/yvvyee/MyServer"
+}
